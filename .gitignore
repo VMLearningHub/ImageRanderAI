@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pth
+.cache/
+data/train/*/*
+data/val/*/*
+!data/train/*/.gitkeep
+!data/val/*/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
